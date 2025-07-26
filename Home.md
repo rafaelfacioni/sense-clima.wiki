@@ -1,6 +1,6 @@
 Welcome to the sense-clima wiki!
 
-*Hoje* eu fiz algumas coisas.
+**Hoje **eu fiz algumas coisas.
 
 asdadasfasgfdsgfagdssf
 
